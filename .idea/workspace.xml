@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="5e6c129b-c881-40de-b6ed-4c8e26493b85" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/app/(auth)/layout.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/(auth)/sign-in/page.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/(auth)/sign-up/page.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/(root)/layout.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/components/AuthForm.tsx" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="EmbeddingIndexingInfo">
+    <option name="cachedIndexableFilesCount" value="84" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0002110686599872" />
+      <entry key="MS500" value="1.1840283577710222" />
+      <entry key="S2" value="1.6549699330549925" />
+      <entry key="S5" value="1.849317917233229" />
+      <entry key="S10" value="2.084948195601215" />
+      <entry key="S30" value="4.287947174671651" />
+      <entry key="S60" value="7.194707275530669" />
+      <entry key="M2" value="10.285398376487201" />
+      <entry key="M5" value="13.350834828943201" />
+      <entry key="M10" value="16.073199763802357" />
+      <entry key="M15" value="18.985603346474342" />
+      <entry key="M30" value="26.72791514237525" />
+      <entry key="H1" value="38.563269352572874" />
+      <entry key="H2" value="64.92840680617138" />
+      <entry key="H4" value="137.15102249277518" />
+      <entry key="D1" value="414.1743410014325" />
+      <entry key="W1" value="521.9348318342081" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="5.011011516938399E-146" />
+      <entry key="S10" value="2.2385288733760835E-73" />
+      <entry key="S30" value="6.071848126730543E-25" />
+      <entry key="S60" value="7.792206444089211E-13" />
+      <entry key="M2" value="8.827347531444095E-7" />
+      <entry key="M5" value="0.0037873223324904437" />
+      <entry key="M10" value="0.06158069218151568" />
+      <entry key="M15" value="0.15703477432891588" />
+      <entry key="M30" value="0.428890810378988" />
+      <entry key="H1" value="0.8239117372303097" />
+      <entry key="H2" value="1.5128609348156983" />
+      <entry key="H4" value="3.3220986221463376" />
+      <entry key="D1" value="11.111532315827118" />
+      <entry key="W1" value="14.356059949511923" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.07382033246836273" />
+      <entry key="MS500" value="0.6901012215815061" />
+      <entry key="S2" value="1.4349188638429784" />
+      <entry key="S5" value="1.7452738153185448" />
+      <entry key="S10" value="2.020219590684297" />
+      <entry key="S30" value="4.203880950314839" />
+      <entry key="S60" value="7.109285564928586" />
+      <entry key="M2" value="10.220213803871278" />
+      <entry key="M5" value="13.320013716301949" />
+      <entry key="M10" value="16.114888873376067" />
+      <entry key="M15" value="19.127963775309958" />
+      <entry key="M30" value="27.147076724848468" />
+      <entry key="H1" value="39.379293201195146" />
+      <entry key="H2" value="66.43368257447588" />
+      <entry key="H4" value="140.46496253450073" />
+      <entry key="D1" value="425.2817343662318" />
+      <entry key="W1" value="536.2901406261796" />
+    </decayedShown>
+  </component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="CurrentFile" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 2,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3Dt8feUAIdKUvSZpQkAsesMw65Q" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Node.js.index.ts.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;javascript.preferred.runtime.type.id&quot;: &quot;node&quot;,
+    &quot;js.debugger.nextJs.config.created.client&quot;: &quot;true&quot;,
+    &quot;js.debugger.nextJs.config.created.server&quot;: &quot;true&quot;,
+    &quot;js.linters.configure.manually.selectedeslint&quot;: &quot;true&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.standard&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;C:\\Users\\ag591\\OneDrive\\Desktop\\jsm_interview_prepper\\node_modules\\eslint&quot;,
+    &quot;node.js.selected.package.standard&quot;: &quot;&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;run.code.analysis.last.selected.profile&quot;: &quot;pProject Default&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;settings.javascript.prettier&quot;,
+    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;,
+    &quot;ts.external.directory.path&quot;: &quot;C:\\Users\\ag591\\OneDrive\\Desktop\\jsm_interview_prepper\\node_modules\\typescript\\lib&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\ag591\OneDrive\Desktop\jsm_interview_prepper\components" />
+      <recent name="C:\Users\ag591\OneDrive\Desktop\jsm_interview_prepper\public\covers" />
+      <recent name="C:\Users\ag591\OneDrive\Desktop\jsm_interview_prepper\public" />
+      <recent name="C:\Users\ag591\OneDrive\Desktop\jsm_interview_prepper\app" />
+      <recent name="C:\Users\ag591\OneDrive\Desktop\jsm_interview_prepper\app\(root)" />
+    </key>
+  </component>
+  <component name="RunManager" selected="npm.Next.js: server-side">
+    <configuration name="Next.js: debug client-side" type="JavascriptDebugType" uri="http://localhost:3000/">
+      <method v="2" />
+    </configuration>
+    <configuration name="Next.js: server-side" type="js.build_tools.npm">
+      <package-json value="$PROJECT_DIR$/package.json" />
+      <command value="run" />
+      <scripts>
+        <script value="dev" />
+      </scripts>
+      <node-interpreter value="project" />
+      <envs />
+      <method v="2" />
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-31caf2ab9e3c-JavaScript-WS-261.24374.125" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="5e6c129b-c881-40de-b6ed-4c8e26493b85" name="Changes" comment="" />
+      <created>1779090109435</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1779090109435</updated>
+      <workItem from="1779090110506" duration="10104000" />
+      <workItem from="1779107049528" duration="1167000" />
+      <workItem from="1779169259656" duration="7061000" />
+      <workItem from="1779176475803" duration="10377000" />
+      <workItem from="1779290469365" duration="1237000" />
+      <workItem from="1779376136531" duration="2818000" />
+      <workItem from="1779430886054" duration="8868000" />
+      <workItem from="1779513081152" duration="4788000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
